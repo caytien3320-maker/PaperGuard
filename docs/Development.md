@@ -27,7 +27,7 @@ python -I -B -X utf8 .\tools\Package.py --out .\dist
 
 ## 运行测试
 
-本机可以先安装 [requirements.txt](../requirements.txt) 里的依赖，再运行核心自动化测试：
+推送到 `main` 或打开拉取请求时，GitHub Actions 会在 Windows 上安装 [requirements.txt](../requirements.txt) 并运行 `tests` 里的核心自动化测试。本机也可以先安装同一份依赖，再运行：
 
 ~~~powershell
 python -m pip install -r requirements.txt
