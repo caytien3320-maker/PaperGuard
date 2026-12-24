@@ -27,7 +27,14 @@ python -I -B -X utf8 .\tools\Package.py --out .\dist
 
 ## 运行测试
 
-桌面包完成安装后，在源码根目录运行核心自动化测试。以下示例假定已解压并已初始化的桌面程序位于源码目录旁的 PaperGuard-Desktop。
+推送到 `main` 或打开拉取请求时，GitHub Actions 会在 Windows 上安装 [requirements.txt](../requirements.txt) 并运行 `tests` 里的核心自动化测试。本机也可以先安装同一份依赖，再运行：
+
+~~~powershell
+python -m pip install -r requirements.txt
+python -I -B -X utf8 -m unittest discover -s tests -p 'test_*.py' -v
+~~~
+
+桌面包完成安装后，也可以在源码根目录用已初始化的运行环境测试。以下示例假定已解压并已初始化的桌面程序位于源码目录旁的 PaperGuard-Desktop。
 
 ~~~powershell
 & ..\PaperGuard-Desktop\runtime\python.exe -I -B -X utf8 -m unittest discover -s tests -p 'test_*.py' -v
