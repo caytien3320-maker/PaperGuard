@@ -65,3 +65,5 @@
 ## 让下一位作者少翻几页指南
 
 如果 PaperGuard 帮你省下了一次手工排版，欢迎点右上角的 **Star**，方便下次投稿时找回来。你也可以[提交一本期刊的公开作者指南](https://github.com/caytien3320-maker/PaperGuard/issues/new?template=journal.md)，或用[合成示例反馈问题](https://github.com/caytien3320-maker/PaperGuard/issues/new?template=bug.md)。
+
+[下载分享卡片](assets/share-card.png) · [打开桌面界面预览](assets/filled.png) · [查看核验结果示例](assets/result.png)

@@ -36,3 +36,5 @@ Both editions run on Windows x64 and currently have a Chinese interface. Extract
 [Build and verification](docs/Development.md) · [Distribution notes](NOTICE.md) · [Report a bug using a synthetic example](https://github.com/caytien3320-maker/PaperGuard/issues/new?template=bug.md)
 
 If this saves you a formatting pass, **star the repository** to find it again. A link to a journal's public author instructions is also a welcome contribution.
+
+[Share card](assets/share-card.png) · [Desktop preview](assets/filled.png) · [Sample verification screen](assets/result.png)
